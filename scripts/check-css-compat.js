@@ -33,12 +33,12 @@ const SAFE = {
    */
   "css-gradients": ({ value }) => !/\btransparent\b/u.test(value),
   /*
-   * Notes 1 and 2 are the two-value `overflow` shorthand and the `clip` value.
-   * Only single-value declarations ship; scripts/fix-overflow-shorthand.js
-   * splits the shorthands Lightning CSS merges back into longhands.
+   * Note 1 is the two-value `overflow` shorthand, which every in-range browser
+   * supports (Chrome 68, Firefox 61, Safari 13.1), so only note 2, the `clip`
+   * value, still applies. Lightning CSS merges `overflow-x`/`overflow-y` into
+   * the two-value shorthand, which is fine.
    */
-  "css-overflow": ({ value }) =>
-    !/\bclip\b/u.test(value) && value.trim().split(/\s+/u).length === 1,
+  "css-overflow": ({ value }) => !/\bclip\b/u.test(value),
   /*
    * Note 1 is the `each-line` and `hanging` keywords; <length> values work.
    */

@@ -9,7 +9,7 @@ Web administration interface for the Skaut (Scout) handbook. A SvelteKit single-
 ## Commands
 
 - `npm start` — dev server (Vite). Alias for `vite`.
-- `npm run build` — production build. Runs `clean` (prebuild), `vite build`, then `scripts/fix-overflow-shorthand.js` (postbuild).
+- `npm run build` — production build. Runs `clean` (prebuild), then `vite build`.
 - `npm run lint` — runs all linters in parallel: ESLint, Stylelint (CSS), `svelte-check`, and `tsc --noEmit`.
 - `npm run check` — CSS and JS browser-compatibility checks against the build output (`dist/`), so run `build` first.
 - Individual linters: `npm run lint:eslint`, `npm run lint:css:stylelint`, `npm run lint:svelte:svelte-check`, `npm run lint:ts:typecheck`.
