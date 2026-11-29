@@ -68,7 +68,7 @@
     "@tanstack/eslint-plugin-query": "^5.108.4",
     "@tanstack/svelte-query": "^6.4.7",
     "@types/codemirror": "5.60.18",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/showdown": "^2.0.6",
     "autoprefixer": "^10.7.0",
     "doiuse": "^6.0.6",
