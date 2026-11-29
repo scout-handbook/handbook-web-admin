@@ -30,7 +30,6 @@
   "scripts": {
     "prebuild": "npm run clean",
     "build": "vite build",
-    "postbuild": "node scripts/fix-overflow-shorthand.js",
     "check": "FORCE_COLOR=1 run-p -c --aggregate-output check:*",
     "check:css-compat": "node scripts/check-css-compat.js",
     "check:js-compat": "es-check es2021 --module --checkFeatures --ignore ObjectHasOwn,Uint8ArrayFromBase64,Uint8ArrayToBase64,Temporal 'dist/**/*.js'",
@@ -86,7 +85,6 @@
     "npm-run-all2": "^9.0.4",
     "postcss": "^8.5.33",
     "postcss-custom-properties": "^15.0.5",
-    "postcss-overflow-shorthand": "^7.0.1",
     "prettier": "^3.10.1",
     "prettier-plugin-svelte": "^4.2.0",
     "rimraf": "^6.1.4",
