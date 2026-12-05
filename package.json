@@ -80,7 +80,7 @@
     "eslint-plugin-prefer-arrow-functions": "^3.10.2",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-svelte": "^3.23.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jiti": "^2.7.0",
     "npm-run-all2": "^9.1.0",
     "postcss": "^8.5.33",
