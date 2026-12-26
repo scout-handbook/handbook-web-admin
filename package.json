@@ -62,7 +62,7 @@
     "@eslint/markdown": "^9.1.0",
     "@fontsource/open-sans": "^5.3.1",
     "@sveltejs/adapter-static": "^4.0.2",
-    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/kit": "^3.7.0",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tanstack/eslint-plugin-query": "^5.108.9",
     "@tanstack/svelte-query": "^6.4.12",
