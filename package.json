@@ -65,7 +65,7 @@
     "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tanstack/eslint-plugin-query": "^5.108.7",
-    "@tanstack/svelte-query": "^6.4.10",
+    "@tanstack/svelte-query": "^6.4.12",
     "@types/codemirror": "5.60.18",
     "@types/node": "^26.6.12",
     "@types/showdown": "^2.0.6",
