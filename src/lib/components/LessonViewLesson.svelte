@@ -30,7 +30,7 @@
   );
 </script>
 
-<div class:second-level={secondLevel}>
+<div class={{ "second-level": secondLevel }}>
   <h3>{lesson.name}</h3>
   <Button
     cyan

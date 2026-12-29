@@ -32,17 +32,17 @@
   {#if page.state.action?.name === "add-group"}
     <AddGroupPanel />
   {:else if page.state.action?.name === "change-group"}
-    {@const group = groups.current?.get(page.state.action.groupId)}
+    {const group = $derived(groups.current?.get(page.state.action.groupId))}
     {#if group !== undefined}
       <EditGroupPanel {group} groupId={page.state.action.groupId} />
     {/if}
   {:else if page.state.action?.name === "delete-group"}
-    {@const group = groups.current?.get(page.state.action.groupId)}
+    {const group = $derived(groups.current?.get(page.state.action.groupId))}
     {#if group !== undefined}
       <DeleteGroupDialog {group} groupId={page.state.action.groupId} />
     {/if}
   {:else if page.state.action?.name === "import-group-members"}
-    {@const group = groups.current?.get(page.state.action.groupId)}
+    {const group = $derived(groups.current?.get(page.state.action.groupId))}
     {#if group !== undefined}
       <ImportGroupMembersPanel {group} groupId={page.state.action.groupId} />
     {/if}
@@ -68,7 +68,7 @@
   {:else}
     {#each groups.current as [id, group] (id)}
       <br />
-      <h3 class:public={id === "00000000-0000-0000-0000-000000000000"}>
+      <h3 class={{ public: id === "00000000-0000-0000-0000-000000000000" }}>
         {group.name}
       </h3>
       {#if adminOrSuperuser}

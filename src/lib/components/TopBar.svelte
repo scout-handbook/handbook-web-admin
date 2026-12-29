@@ -12,26 +12,25 @@
 <div>
   <UserAccountBox />
   <a
-    class:active-tab={routeId === "/" || routeId === "/lessons"}
+    class={{ "active-tab": routeId === "/" || routeId === "/lessons" }}
     href={resolve("lessons")}
   >
     Lekce
   </a>
   <a
-    class:active-tab={routeId === "/competences"}
+    class={{ "active-tab": routeId === "/competences" }}
     href={resolve("competences")}
   >
     Body
   </a>
-  <a class:active-tab={routeId === "/images"} href={resolve("images")}>
+  <a class={{ "active-tab": routeId === "/images" }} href={resolve("images")}>
     Obrázky
   </a>
-  <a class:active-tab={routeId === "/users"} href={resolve("users")}>
+  <a class={{ "active-tab": routeId === "/users" }} href={resolve("users")}>
     Uživatelé
   </a>
   <a
-    class="groups"
-    class:active-tab={routeId === "/groups"}
+    class={["groups", { "active-tab": routeId === "/groups" }]}
     href={resolve("groups")}
   >
     Uživatelské skupiny

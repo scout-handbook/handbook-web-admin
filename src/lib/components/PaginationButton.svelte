@@ -10,7 +10,7 @@
   let { active = false, children, onclick }: Props = $props();
 </script>
 
-<button class:active {onclick} type="button">
+<button class={{ active }} {onclick} type="button">
   {@render children()}
 </button>
 

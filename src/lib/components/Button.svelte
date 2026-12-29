@@ -22,7 +22,7 @@
   }: Props = $props();
 </script>
 
-<button class:cyan class:green class:red class:yellow {onclick} type="button">
+<button class={{ cyan, green, red, yellow }} {onclick} type="button">
   {#if icon !== ""}
     <i class={`icon-${icon}`}></i>
   {/if}
