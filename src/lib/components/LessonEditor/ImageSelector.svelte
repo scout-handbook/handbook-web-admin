@@ -27,7 +27,7 @@
   let currentPageList = $derived(imageQuery.data?.slice(pageStart, pageEnd));
 </script>
 
-<div class="selector" class:selector-open={imageSelectorOpen}>
+<div class={["selector", { "selector-open": imageSelectorOpen }]}>
   <div class="button-wrapper">
     <Button icon="up-open" onclick={oncloseImageSelector} yellow>Zavřít</Button>
     <!-- TODO: Re-enable uploads in editor without discarding its contents

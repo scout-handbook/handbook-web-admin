@@ -7,8 +7,8 @@
   let { darkBackground = false, inline = false }: Props = $props();
 </script>
 
-<div class:container={inline}>
-  <div class="indicator" class:dark-background={darkBackground}></div>
+<div class={{ container: inline }}>
+  <div class={["indicator", { "dark-background": darkBackground }]}></div>
 </div>
 
 <style>

@@ -68,7 +68,7 @@
   {:else}
     {#each groups.current as [id, group] (id)}
       <br />
-      <h3 class:public={id === "00000000-0000-0000-0000-000000000000"}>
+      <h3 class={{ public: id === "00000000-0000-0000-0000-000000000000" }}>
         {group.name}
       </h3>
       {#if adminOrSuperuser}

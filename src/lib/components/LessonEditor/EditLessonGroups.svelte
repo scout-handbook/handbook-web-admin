@@ -44,7 +44,7 @@
     <CheckboxGroup options={allGroups.current} bind:selected={groups}>
       <!-- eslint-disable-next-line @typescript-eslint/no-shadow -- Not applicable to snippets -->
       {#snippet children(id: string, group: Group)}
-        <span class:public={id === "00000000-0000-0000-0000-000000000000"}>
+        <span class={{ public: id === "00000000-0000-0000-0000-000000000000" }}>
           {group.name}
         </span>
       {/snippet}
